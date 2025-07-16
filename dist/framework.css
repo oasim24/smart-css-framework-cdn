@@ -1,0 +1,347 @@
+/*!
+ * Smart-Class Framework by MD Oasim Mia | Softrang
+ * Licensed under Enhanced MIT License
+ * https://github.com/softrang/smart-css
+ */
+
+
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: sans-serif;
+    line-height: 1.5;
+    background-color: #fff;
+    color: #111;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+:root {
+    --color-primary: #4f46e5;
+    --color-secondary: #6366f1;
+    --color-danger: #ef4444;
+    --color-success: #22c55e;
+    --color-gray: #6b7280;
+    --color-bg: #f9fafb;
+}
+
+
+.btn {
+    padding: 0.5rem 1rem;
+    background-color: var(--color-primary);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--color-secondary);
+}
+
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 1rem;
+}
+
+.d-block {
+    display: block;
+}
+
+.d-inline {
+    display: inline;
+}
+
+.d-inline-block {
+    display: inline-block;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.d-grid {
+    display: grid;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+.flex-row {
+    flex-direction: row;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.gap-1 {
+    gap: 0.25rem;
+}
+
+.gap-2 {
+    gap: 0.5rem;
+}
+
+.gap-4 {
+    gap: 1rem;
+}
+
+
+.w-full {
+    width: 100%;
+}
+
+.h-full {
+    height: 100%;
+}
+
+.w-screen {
+    width: 100vw;
+}
+
+.h-screen {
+    height: 100vh;
+}
+
+
+.text-left {
+    text-align: left;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-primary {
+    color: var(--color-primary);
+}
+
+.text-secondary {
+    color: var(--color-secondary);
+}
+
+.text-danger {
+    color: var(--color-danger);
+}
+
+.text-success {
+    color: var(--color-success);
+}
+
+.fw-bold {
+    font-weight: bold;
+}
+
+.fw-normal {
+    font-weight: 400;
+}
+
+.fs-sm {
+    font-size: 0.875rem;
+}
+
+.fs-md {
+    font-size: 1rem;
+}
+
+.fs-lg {
+    font-size: 1.25rem;
+}
+
+
+.p-0 {
+    padding: 0;
+}
+
+.p-1 {
+    padding: 0.25rem;
+}
+
+.p-2 {
+    padding: 0.5rem;
+}
+
+.p-4 {
+    padding: 1rem;
+}
+
+.m-0 {
+    margin: 0;
+}
+
+.m-1 {
+    margin: 0.25rem;
+}
+
+.m-2 {
+    margin: 0.5rem;
+}
+
+.m-4 {
+    margin: 1rem;
+}
+
+.mt-1 {
+    margin-top: 0.25rem;
+}
+
+.mb-1 {
+    margin-bottom: 0.25rem;
+}
+
+.ml-1 {
+    margin-left: 0.25rem;
+}
+
+.mr-1 {
+    margin-right: 0.25rem;
+}
+
+
+.border {
+    border: 1px solid #ddd;
+}
+
+.border-none {
+    border: none;
+}
+
+.rounded {
+    border-radius: 6px;
+}
+
+.rounded-full {
+    border-radius: 9999px;
+}
+
+.border-primary {
+    border-color: var(--color-primary);
+}
+
+
+.transition {
+    transition: all 0.3s ease;
+}
+
+.hover-opacity:hover {
+    opacity: 0.8;
+}
+
+.scale-hover:hover {
+    transform: scale(1.05);
+}
+
+@media (min-width: 640px) {
+    .sm\:d-block {
+        display: block;
+    }
+
+    .sm\:d-flex {
+        display: flex;
+    }
+
+    .sm\:text-center {
+        text-align: center;
+    }
+}
+
+@media (min-width: 768px) {
+    .md\:d-block {
+        display: block;
+    }
+
+    .md\:d-flex {
+        display: flex;
+    }
+
+    .md\:text-center {
+        text-align: center;
+    }
+}
+
+@media (min-width: 1024px) {
+    .lg\:d-block {
+        display: block;
+    }
+
+    .lg\:d-flex {
+        display: flex;
+    }
+}
+
+@media (min-width: 1280px) {
+    .xl\:d-block {
+        display: block;
+    }
+
+    .xl\:d-flex {
+        display: flex;
+    }
+}
+
+
+.card {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+    display: none;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.shadow {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
